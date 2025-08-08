@@ -33,6 +33,7 @@ classifiers = [
 dependencies = [
   "numpy~=2.0",
   "protobuf",
+  "torch>=2.8.0",
 ]
 
 [project.urls]
@@ -40,6 +41,7 @@ Homepage = "https://github.com/google-research/google-research/tree/master/scann
 
 [project.optional-dependencies]
 tf = ["tensorflow~=2.19.0"]
+pt = ["torch"]
 
 [tool.setuptools]
 packages = { find = {} }

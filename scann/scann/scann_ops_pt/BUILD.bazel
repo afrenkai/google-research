@@ -1,0 +1,10 @@
+py_library(
+    name = "scann_ops_pt",
+    srcs = ["__init__.py"],
+    visibility = ["//visibility:public"],
+    deps = [
+        "//scann/scann_ops/cc/python:scann_pybind",
+    ],
+)
+
+
